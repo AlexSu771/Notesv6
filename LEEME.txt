@@ -1,0 +1,4 @@
+Notas Privadas v5
+Sube todos los archivos a la raíz del mismo repositorio GitHub Pages. Conserva la URL para mantener las notas locales. Exporta una copia cifrada antes de actualizar. Cierra y vuelve a abrir la aplicación tras publicar. Clave de 4 caracteres para nuevos espacios; las claves existentes se conservan.
+
+V6: selector continuo HSV, codigo HEX y selector del sistema.
